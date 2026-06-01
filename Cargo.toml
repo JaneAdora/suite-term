@@ -1,0 +1,13 @@
+[package]
+name = "suite-term"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+default = ["clipboard"]
+clipboard = ["base64"]
+panic-hook = ["crossterm"]
+
+[dependencies]
+base64 = { version = "0.22", optional = true }
+crossterm = { version = "0.28", optional = true }
